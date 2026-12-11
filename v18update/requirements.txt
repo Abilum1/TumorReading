@@ -1,0 +1,5 @@
+# CPU postprocessing on Python 3.12.
+# Optional heatmap, MONAI and Dataset117 use the separately supplied runtime.
+numpy>=2.4,<3
+scipy>=1.17,<2
+SimpleITK>=2.5.6,<3
